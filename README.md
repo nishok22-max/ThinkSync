@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Aetheris OS
+# ⚡ ThinkSync OS
 
 **Multimodal Autonomous Research Agent Platform**
 
